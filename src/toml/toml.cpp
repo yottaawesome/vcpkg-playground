@@ -14,6 +14,22 @@ struct A
 	toml::table T;
 };
 
+/*
+* The following code:
+toml::table tbl{
+	{ "title", "Config" },
+	{ "network", toml::table{
+		{ "port", 8080 },
+		{ "enabled", true }
+	}}
+};
+* Yields the following TOML representation:
+title = 'Config'
+
+[network]
+enabled = true
+port = 8080
+*/
 struct TomlFile
 {
 	template<typename TUnderlying>
