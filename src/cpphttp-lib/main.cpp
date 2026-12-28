@@ -1,8 +1,7 @@
-#define CPPHTTPLIB_OPENSSL_SUPPORT
-#include <httplib.h>
-
 import std;
+import cpphttplib;
 
+// MSVC bug, won't compile: https://developercommunity.microsoft.com/t/C-Modules:-LNK2019-unresolved-external/11159803
 auto main() -> int
 {
 	// HTTP
