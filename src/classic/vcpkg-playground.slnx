@@ -1,0 +1,15 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Solution Items/" />
+  <Project Path="BoostBeastWebSocket/BoostBeastWebSocket.vcxproj" Id="29a73e05-d4c6-456e-ad06-3e9a1c6d6c3d" />
+  <Project Path="cpphttp-lib/cpphttp-lib.vcxproj" Id="c6236f46-d372-4f49-b3b0-cf6b8291d18f" />
+  <Project Path="dear-imgui/dear-imgui.vcxproj" Id="4aa61234-63a0-4ef9-a882-192957eec9c9" />
+  <Project Path="ICU/ICU.vcxproj" Id="f48ae4e6-9439-4ce0-bcb7-e4e59e586e1f" />
+  <Project Path="spdlog-module/spdlog-module.vcxproj" Id="8519ac12-364a-43fc-9467-b36010d2deef" />
+  <Project Path="SqlLite3/SqlLite3.vcxproj" Id="90f09038-2267-4a9f-a393-d99ba8628c3f" />
+  <Project Path="vcpkg-manifest-mode/vcpkg-manifest-mode.vcxproj" Id="4996db87-928d-4a3c-b64e-65414d6c7eba" />
+  <Project Path="wxWidgetsHelloWorld/wxWidgetsHelloWorld.vcxproj" Id="303242e8-2beb-47bc-814c-bc601b2f032f" />
+</Solution>
