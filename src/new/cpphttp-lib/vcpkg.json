@@ -1,0 +1,8 @@
+{
+  "name": "cpphttp-lib-test",
+  "version": "1.0.0",
+  "dependencies": [
+    "cpp-httplib",
+    "openssl"
+  ]
+}

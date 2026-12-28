@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="cpphttp-lib/cpphttp-lib.vcxproj" Id="c6236f46-d372-4f49-b3b0-cf6b8291d18f" />
+</Solution>
