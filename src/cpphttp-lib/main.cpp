@@ -1,23 +1,11 @@
 import std;
-import cpphttplib;
+import CppServer;
 
-// MSVC bug, won't compile: https://developercommunity.microsoft.com/t/C-Modules:-LNK2019-unresolved-external/11159803
+// MSVC bug, won't compile, hence the redundant include for httplib: https://developercommunity.microsoft.com/t/C-Modules:-LNK2019-unresolved-external/11159803
 auto main() -> int
 {
-	// HTTP
-	auto svr = httplib::Server{};
-
-	// HTTPS
-	//httplib::SSLServer svr("./cert.pem", "./key.pem");
-
-	svr.Get(
-		"/hi", 
-		[](const httplib::Request&, httplib::Response& res) 
-		{
-			res.set_content("Hello World!", "text/plain");
-		});
-
-	svr.listen("0.0.0.0", 8080);
+	auto server = Setup::Setup();
+	server->listen("0.0.0.0", 8080);
 
 	return 0;
 }

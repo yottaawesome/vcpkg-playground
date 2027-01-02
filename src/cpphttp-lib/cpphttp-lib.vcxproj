@@ -156,9 +156,14 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="cpphttplib.ixx" />
+    <ClCompile Include="CppServer.ixx" />
+    <ClCompile Include="HTML\Setup.ixx" />
+    <ClCompile Include="Strings.ixx" />
     <ClCompile Include="main.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <None Include="HTML\index.html" />
+    <None Include="HTML\style.css" />
     <None Include="vcpkg.json" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

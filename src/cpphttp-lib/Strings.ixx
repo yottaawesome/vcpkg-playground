@@ -1,0 +1,2 @@
+export module CppServer:Strings;
+

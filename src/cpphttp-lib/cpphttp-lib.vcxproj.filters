@@ -21,8 +21,19 @@
     <ClCompile Include="cpphttplib.ixx">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="Strings.ixx">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CppServer.ixx">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="HTML\Setup.ixx">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <None Include="vcpkg.json" />
+    <None Include="HTML\index.html" />
+    <None Include="HTML\style.css" />
   </ItemGroup>
 </Project>
