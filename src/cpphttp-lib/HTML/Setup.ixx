@@ -21,7 +21,9 @@ export namespace Setup
 		if (ifstream.bad())
 			throw std::runtime_error{ std::format("Failed opening file: {}", file.string()) };
 
-		return std::string{ std::istreambuf_iterator<char>{ifstream},{} };
+		auto ss = std::ostringstream{};
+		ss << ifstream.rdbuf();
+		return std::move(ss).str();
 	}
 
 	auto HttpGet(std::string_view fileName, httplib::Response& res, const std::string& contentType) -> void
